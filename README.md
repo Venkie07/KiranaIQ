@@ -181,7 +181,7 @@ kirana-iq/
 ## Installation
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Venkie07/KiranaIQ
 cd kirana-iq
 npm install
 ```
